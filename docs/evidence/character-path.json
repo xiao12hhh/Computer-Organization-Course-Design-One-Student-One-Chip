@@ -1,0 +1,55 @@
+{
+  "frame": {
+    "sample_row6_col11": {
+      "rgb": [
+        255,
+        196,
+        183
+      ],
+      "brightness": 212,
+      "index": 7,
+      "character": "#",
+      "ascii": "0x23"
+    },
+    "matching_rows_rstrip": 30,
+    "matching_saved_characters": 1919,
+    "unrecorded_row29_col64_predicted": " "
+  },
+  "logisim": [
+    {
+      "pc": "0x0",
+      "x1": "0x0",
+      "x2": "0x0",
+      "x3": "0x0"
+    },
+    {
+      "pc": "0x4",
+      "x1": "0x1000",
+      "x2": "0x0",
+      "x3": "0x0"
+    },
+    {
+      "pc": "0x8",
+      "x1": "0x1000",
+      "x2": "0x23",
+      "x3": "0x0"
+    },
+    {
+      "pc": "0xc",
+      "x1": "0x1000",
+      "x2": "0x23",
+      "x3": "0x0"
+    },
+    {
+      "pc": "0x10",
+      "x1": "0x1000",
+      "x2": "0x23",
+      "x3": "0x23"
+    }
+  ],
+  "c_model_and_npc_callback": {
+    "address": "0x10000000",
+    "size": 1,
+    "output": "#"
+  }
+}
